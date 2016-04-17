@@ -1,0 +1,1 @@
+![Autonomiccs white logo](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/tools/project-logo/autonomiccsWhite.png)
