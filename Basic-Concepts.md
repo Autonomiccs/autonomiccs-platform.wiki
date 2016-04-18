@@ -22,7 +22,7 @@ Virtualization is a technique that allows the partition of physical servers into
 
 Each virtualization type has its advantages. Thus, a CC environment may use different hypervisors in order to attend the most variety of demands.
 
-## Consolidation
+## Workload consolidation
 
 Workload consolidation is a management technique that aims to organize workloads (virtual machines) into servers, enabling the shutdown of idle ones. Moreover, that technique can provide great benefits reducing the energy consumption of cloud computing environment.
 
