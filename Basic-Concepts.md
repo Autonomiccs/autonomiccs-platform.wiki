@@ -10,7 +10,7 @@ Cloud computing is a model for providing on-demand computing resources (network,
 
 Cloud computing orchestration is the process of creating and managing the cloud environment. CC environments are complex and heterogeneous, having numerous components that must be interconnected and managed. Those characteristics make CC management infeasible without a tool capable of creating and managing together the underlying elements such as hypervisors, networking and storage devices.
 
-There are tools such as [CloudStack](https://cloudstack.apache.org/), [HP Helion Eucalyptus](http://www8.hp.com/us/en/cloud/helion-eucalyptus.html), [OpenNebula](http://opennebula.org/) and [OpenStack](http://www.openstack.org/) that are used to orchestrate the most different elements and create a cloud.
+There are tools such as [CloudStack](https://cloudstack.apache.org/), [HPE Helion Eucalyptus](http://www8.hp.com/us/en/cloud/helion-eucalyptus.html), [OpenNebula](http://opennebula.org/) and [OpenStack](http://www.openstack.org/) that are used to orchestrate the most different elements and create a cloud.
 
 ## Virtualization
 
