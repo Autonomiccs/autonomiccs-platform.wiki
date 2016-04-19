@@ -4,7 +4,7 @@ As a consequence of our efforts to design an autonomic management tool, after in
 
 ## Change the heuristic
 
-To do that see the following steps:
+To change the autonomic system heuristics, see the following steps:
 - go to _"Global Settings"_view and search for the _"autonomiccs.clustermanager.algorithm"_ variable;
 - write the full qualified name of the heuristic algorithm and save the configuration;
 - finish configuration pressing _"close"_ in the message given (attention, our solution does not require the CloudStack management server to be restarted after a change in its configuration, as the message says).
