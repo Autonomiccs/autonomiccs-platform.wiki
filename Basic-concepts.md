@@ -1,4 +1,4 @@
-In this page we present an overview of concepts that are the basis of our solutions.
+In this page, we present an overview of concepts that are the basis of our solutions.
 
 ## Cloud computing (CC)
 
@@ -34,3 +34,10 @@ Multi-agent systems are an aggregation of agents that perform simple tasks in or
 
 [Kephart and Chess](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=1160055) (2003) presented an autonomic model to deal with large, complex and heterogeneous computing environments such as a CC system. The model presented by [Kephart and Chess](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=1160055) comprises four (4) distinct phases, (i) monitoring; (ii) analysis; (iii) planning and (iv) execution. Those phases are constantly executed, allowing the system to learn environment behaviors and adapt itself. Moreover, there has been a great effort of researchers to develop techniques and models to deal with workload consolidation, SLAs management and computing resources optimization (using overcommitment of resources or activating and deactivating physical hosts).
 
+### - Autonomic vs Automatic
+
+Note that autonomic and automatic systems are completely different models.
+
+Automatic systems are the ones that present a programmed behavior in a programmed timeline, such automatic actions are useful to keep an agenda of events (e.g. scripts to make backup, send notification, migrate VMs, etc).
+
+Autonomic systems perform tasks that an automatic system can handle but with the capacity to learn the environment metrics, understand its state, analyse the given alternatives, plan actions and execute them. These systems are not programed to do the same routine all the time, they can adjust themselves according the managed environment.
