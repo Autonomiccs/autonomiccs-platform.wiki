@@ -3,12 +3,27 @@
 Welcome to the Autonomiccs platform wiki!
 
 # Introduction
-This wiki presents the Autonomiccs platform, the project of an open source software that enhance the management of cloud computing infrastructures. Also, you can find more about this project at the [README](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/README.md) file.
+This wiki presents the Autonomiccs platform, the project of an open source software that enhances the management of cloud computing infrastructures. Also, you can find more about this project at the [README](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/README.md) file.
 
-# Basic concepts
+# Some topics presented at this wiki
+## Basic concepts
 
 Please, go to [Basic concepts](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Basic-concepts) for more details about topics as cloud computing; cloud computing orchestration; virtualization; workload consolidation and multi-agents systems and autonomic computing systems.
 
+## Autonomiccs platform
+
+You can learn more about our software at the [Autonomiccs platform](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Autonomiccs-platform) page.
+
+## Heuristics
+
+Understand heuristics and how to use them at the [Heuristics](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Heuristics) page
+
+## Installation
+
+The [Installation](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Installation) page will guide you through the steps to install our autonomic platform in an environment managed by the Apache CloudStack.
+
+## Usage
+After installing our plugin, you can see the [Usage](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Usage) page to understand how to use an autonomic system in your cloud.
 #Solution
 
 Our software is a plugin to Apache CloudStack, it is easily deployed at environment managed by the Apache CloudStack. Please, to see more details how to install, go to [Installation](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Installation) page.
