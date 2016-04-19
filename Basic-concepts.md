@@ -40,4 +40,4 @@ Note that autonomic and automatic systems are completely different models.
 
 Automatic systems are the ones that present a programmed behavior in a programmed timeline, such automatic actions are useful to keep an agenda of events (e.g. scripts to make backup, send notification, migrate VMs, etc).
 
-Autonomic systems perform tasks that an automatic system can handle but with the capacity to learn the environment metrics, understand its state, analyse the given alternatives, plan actions and execute them. These systems are not programed to do the same routine all the time, they can adjust themselves according the managed environment.
+Autonomic systems perform tasks that an automatic system can handle but with the capacity to monitor a set of environment's metrics, understand its state, analyse the given alternatives, plan actions and execute them. These systems are not programed to do the same routine all the time, they can adjust themselves according the managed environment.
