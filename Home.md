@@ -3,12 +3,12 @@
 Welcome to the Autonomiccs platform wiki!
 
 # Introduction
-This wiki presents the Autonomiccs platform, the project of an open source software that enhances the management of cloud computing infrastructures. Also, you can find more about this project at the [README](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/README.md) file.
+This wiki presents the Autonomiccs platform, the project of an open source plugin for Apache CloudStack that enhances the management of cloud computing infrastructures. Also, you can find more about this project at the [README](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/README.md) file.
 
 # Some topics presented at this wiki
 ## Basic concepts
 
-Please, go to [Basic concepts](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Basic-concepts) for more details about topics as cloud computing; cloud computing orchestration; virtualization; workload consolidation and multi-agents systems and autonomic computing systems.
+Please, go to [Basic concepts](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Basic-concepts) for more details about topics as cloud computing; cloud computing orchestration; virtualization; workload consolidation, multi-agents systems and autonomic computing systems.
 
 ## Autonomiccs platform
 
