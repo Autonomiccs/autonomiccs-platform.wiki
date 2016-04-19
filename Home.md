@@ -31,7 +31,7 @@ Our software is a plugin to Apache CloudStack, it is easily deployed at environm
 This software can monitor and act upon cloud computing environments. We took great effort to ensure that this platform could be flexible, allowing to easily deploy different [Heuristics](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Heuristics) at runtime. Please, go to [Autonomiccs platform](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Autonomiccs-platform) to learn more about our autonomic platform.
 
 # Founders
-We are a group of researchers with more than two (2) years of experience in cloud computing management.
+We are a group of researchers with more than two (3) years of experience in cloud computing management with Apache CloudStack.
 
 The group pushed forward this project because this is the area of our academic work as M.Sc. and Ph.D. students; we are deeply involved in the research and development of cloud computing solutions. We are also engaged in the community improving the Apache CloudStack code base; in fact, one of the founders is an Apache committer working regularly on the Apache CloudStack project.
 
