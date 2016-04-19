@@ -14,7 +14,7 @@ There are tools such as [CloudStack](https://cloudstack.apache.org/), [HPE Helio
 
 ## Virtualization
 
-Virtualization is a technique that allows the partition of physical servers into logical ones (as presented by [Tholeti](https://www.ibm.com/developerworks/cloud/library/cl-hypervisorcompare/). It offers advantages such as efficient use of physical resources, availability, agility and greater control of the infrastructure. Virtualization can be performed in three different approaches (presented by the [IBM System x Virtualization Strategies](http://www.redbooks.ibm.com/abstracts/redp4480.html?Open)).
+Virtualization is a technique that allows the partition of physical servers into logical ones (as presented by [Tholeti](https://www.ibm.com/developerworks/cloud/library/cl-hypervisorcompare/)). It offers advantages such as efficient use of physical resources, availability, agility and greater control of the infrastructure. Virtualization can be performed in three different approaches (presented by the [IBM System x Virtualization Strategies](http://www.redbooks.ibm.com/abstracts/redp4480.html?Open)).
 
 - Type 1: hypervisor runs directly over the hardware, such as [VMware vSphere](http://www.vmware.com/products/vsphere-hypervisor/), [Xen](http://wiki.xenproject.org/wiki/Xen_Overview) and Linux [KVM] (http://www.linux-kvm.org/page/Main_Page);
 - Type 2: hypervisor runs over an existing operating system (OS) as an application, such as [VirtualBox](https://www.virtualbox.org/);
