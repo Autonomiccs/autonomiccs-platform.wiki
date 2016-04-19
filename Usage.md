@@ -1,0 +1,1 @@
+This page helps with the usage of our plugin; once it is already installed (see [Installation](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Installation) if have not installed yet), there are few instructions and concepts to be presented.
