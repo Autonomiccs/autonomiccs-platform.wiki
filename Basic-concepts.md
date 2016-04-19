@@ -38,6 +38,6 @@ Multi-agent systems are an aggregation of agents that perform simple tasks in or
 
 Note that autonomic and automatic systems are completely different models.
 
-Automatic systems are the ones that present a programmatic behavior; such automatic actions are useful to keep an agenda of events (e.g. scripts to make backup, email notifications, migrate VMs, etc). However, those systems are meant to be used in control closed environments with well-known workloads.
+Automatic systems are the ones that present a programmatic behavior; such automatic actions are useful to keep an agenda of events (e.g. scripts to make backup, email notifications, migrate VMs, and others). However, those systems are meant to be used in control closed environments with well-known workloads.
 
 Autonomic systems perform tasks that an automatic system can handle but with the capacity to monitor a set of environment's metrics, understand its state, analyse the given alternatives, plan actions and execute them. These systems are not programed to do the same routine all the time, they can adjust themselves according the managed environment.
