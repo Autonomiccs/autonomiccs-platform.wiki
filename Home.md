@@ -33,7 +33,7 @@ This software can monitor and act upon cloud computing environments. We took gre
 # Founders
 We are a group of researchers with more than three (3) years of experience in cloud computing management with Apache CloudStack.
 
-The group pushed forward this project because this is the area of our academic work as M.Sc. and Ph.D. students; we are deeply involved in the research and development of cloud computing solutions. We are also engaged in the community improving the Apache CloudStack code base; in fact, one of the founders is an Apache committer working regularly on the Apache CloudStack project.
+The group pushed forward this project because this is the area of our academic work as M.Sc. and Ph.D. students; we are deeply involved in the research and development of cloud computing solutions. We are also engaged in the community improving the Apache CloudStack code base.
 
 We find this project great because while we can help companies to save energy and optimize computing resource usage, we can reduce the pollution that is caused by energy generation. On top of that, we foresee the chance of evolving the research in this area.
 
