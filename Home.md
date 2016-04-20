@@ -24,9 +24,10 @@ The [Installation](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Inst
 
 ## Usage
 After installing our plugin, you can see the [Usage](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Usage) page to understand how to use an autonomic system in your cloud.
+
 #Solution
 
-Our software is a plugin to Apache CloudStack, it is easily deployed at environments managed by the Apache CloudStack. This software can monitor and act upon cloud computing environments pursuing goals that can be dynamically changed at the runtime. We took great effort to ensure that this platform could be flexible, allowing to easily deploy different [Heuristics](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Heuristics) on the fly.
+Our software is a plugin that can be deployed in environments managed by the Apache CloudStack. The software monitors and acts upon cloud computing environments, pursuing the environment administrator goals (modeled according to a customized set of heuristics). We took great effort to ensure that this platform could be flexible, allowing to easily deploy different [Heuristics](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Heuristics) at runtime.
 
 Our platform deals with the size, dynamism and heterogeneity (different hypervisors and host configurations) of the cloud computing environment.
 
