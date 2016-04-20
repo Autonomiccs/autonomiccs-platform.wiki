@@ -39,4 +39,4 @@ We find this project great because while we can help companies to save energy an
 
 # Location
 
-Florianópolis has one of the best universities of latin America (UFSC); it also has a high-quality life index and is one of the most beautiful Brazilian cities. These are some of the factors that attracted tech industries and research groups for Florianópolis in the past decade.
+Florianópolis has one of the best universities of latin America (Universidade Federal de Santa Catarina - UFSC); it also has a high-quality life index and is one of the most beautiful Brazilian cities. These are some of the factors that attracted tech industries and research groups for Florianópolis in the past decade.
