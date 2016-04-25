@@ -3,7 +3,7 @@
 Welcome to the Autonomiccs platform wiki!
 
 # Introduction
-This wiki presents the Autonomiccs platform, the project of an open source plugin for Apache CloudStack that enhances the management of cloud computing infrastructures. Also, you can find more about this project at the [README](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/README.md) file.
+This wiki presents the Autonomiccs platform, the project of an open source plugin for Apache CloudStack that enhances the management of cloud computing infrastructures. Also, you can find more about this project at the [README](https://github.com/Autonomiccs/autonomiccs-platform/blob/master/README.md) file and by visiting our [website](http://autonomiccs.com.br).
 
 # Some topics presented at this wiki
 ## Basic concepts
