@@ -14,4 +14,4 @@ The script does the following steps:
 - the script will also modify the _cloud-core_ jar, configuring pointcuts to use AOP with Spring;
 - and then it runs the _moveJars.sh_ script that moves jar files named (see [Jar files](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Install-changes-on-Apache-CloudStack#jar-files)) to the CloudStack lib directory.
 
-Note that to configure the database (in order to apply the changes in [CloudStack database](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Install-changes-on-Apache-CloudStack#cloudstack-database)) it is not required any script, all is done by the Autonomiccs platform manager as the CloudStack service starts.
+Note that to configure the database (in order to apply the changes in [CloudStack database](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Changes-applied-on-Apache-CloudStack#cloudstack-database)) it is not required any script, all is done by the Autonomiccs platform manager as the CloudStack service starts.
