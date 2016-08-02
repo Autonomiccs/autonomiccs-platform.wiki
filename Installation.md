@@ -2,7 +2,7 @@ Before the install guide, be awere that some changes will hapen on the Apache Cl
 
 This process needs to be executed from the host in which the ACS is installed:
 
-- download the installation package [master](http://autonomiccs.com.br/builds/autonomiccsPlatformInstallationPackage-master.zip), [latest stable](http://autonomiccs.com.br/builds/stables/autonomiccsPlatformInstallationPackage-1.0.1.zip);
+- download the installation package [master](http://builds.autonomiccs.com.br/autonomiccsPlatformInstallationPackage-master.zip), [latest stable](http://builds.autonomiccs.com.br/stables/autonomiccsPlatformInstallationPackage-1.0.1.zip);
 - provide execution permission (_chmod u+x_) for the script _install.sh_ and execute it. The script moves Autonomiccs jar files to the CloudStack classpath and adds a spring configuration into CloudStack 'cloud-core' jar to spring-bootstrap-context-inheritable.xml file. That configuration allows the integration of Autonomiccs with CloudsStack work flow by configuring aspect-oriented programming (AOP) with Spring pointcuts to create proxies;
 
 ### Running the install script
