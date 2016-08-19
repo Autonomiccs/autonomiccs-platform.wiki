@@ -12,6 +12,6 @@ The script does the following steps:
 - it presents a message asking if the Apache CloudStack jars are located in the default path (_"CloudStack jars files are in the default directory [/usr/share/cloudstack-management/webapps/client/WEB-INF/lib/]? (y/n)"_), press 'y' to proceed; otherwise, it will ask for the CloudStack directory; be sure that the directory exists and is the right one. If the directory does not exist the script will exit";
 - it creates a backup of the CloudStack _cloud-core_ jar;
 - the script will also modify the _cloud-core_ jar, configuring pointcuts to use AOP with Spring;
-- and then it runs the _moveJars.sh_ script that moves jar files named (see [Jar files](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Install-changes-on-Apache-CloudStack#jar-files)) to the CloudStack lib directory.
+- and then it runs the _moveJars.sh_ script that moves jar files named (see [Jar files](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Changes-applied-on-Apache-CloudStack#jar-files)) to the CloudStack lib directory.
 
 Note that to configure the database (in order to apply the changes in [CloudStack database](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Changes-applied-on-Apache-CloudStack#cloudstack-database)) it is not required any script, all is done by the Autonomiccs platform manager as the CloudStack service starts.
