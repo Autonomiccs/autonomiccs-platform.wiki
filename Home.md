@@ -10,10 +10,6 @@ This wiki presents the Autonomiccs platform, the project of an open source plugi
 
 Please, go to [Basic concepts](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Basic-concepts) for more details about topics as cloud computing; cloud computing orchestration; virtualization; workload consolidation, multi-agents systems and autonomic computing systems.
 
-## Autonomiccs platform
-
-You can learn more about our software at the [Autonomiccs platform](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Autonomiccs-platform) page.
-
 ## Heuristics
 
 Understand heuristics and how to use them at the [Heuristics](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Heuristics) page
