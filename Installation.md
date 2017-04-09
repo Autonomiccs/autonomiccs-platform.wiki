@@ -1,4 +1,4 @@
-Before the install guide, **be awere that some changes will hapen on the Apache CloudStack** database, also there are jars that will be added. Those changes are detailed at the [Changes applied on Apache CloudStack](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Changes-applied-on-Apache-CloudStack).
+Before the install guide, **be awere that some changes will happen on the Apache CloudStack** database, also there are jars that will be added. Those changes are detailed at the [Changes applied on Apache CloudStack](https://github.com/Autonomiccs/autonomiccs-platform/wiki/Changes-applied-on-Apache-CloudStack).
 
 This process needs to be executed from the host in which the ACS is installed:
 
